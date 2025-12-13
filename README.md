@@ -75,7 +75,7 @@ docker build -t urt-frontend .
 ```
 ### Step 3: Run the Docker container
 ```
-docker run -d -p 3000:80 --name urt-frontend urt front-end
+docker run -d -p 3000:80 --name urt-frontend urt-frontend
 ```
 
 ### Step 4: Access the application
@@ -97,19 +97,19 @@ npm install web-vitals
 docker ps
 
 # Stop the container
-docker stop compressor-frontend
+docker stop urt-frontend
 
 # Start the container again
-docker start compressor-frontend
+docker start urt-frontend
 
 # Remove the container
-docker rm compressor-frontend
+docker rm urt-frontend
 
 # View container logs
-docker logs compressor-frontend
+docker logs urt-frontend
 
 # Access container shell (for debugging)
-docker exec -it compressor-frontend sh
+docker exec -it urt-frontend sh
 ```
 
 #### Available Features
