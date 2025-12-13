@@ -78,20 +78,21 @@ docker build -t urt-frontend .
 docker run -d -p 3000:80 --name urt-frontend urt front-end
 ```
 
-#### Step 4: Access the application
+### Step 4: Access the application
 Open your browser and navigate to:
 
 http://localhost:3000
 
-## Troubleshooting
+#### Troubleshooting
 
 If you encounter `web-vitals` module not found error:
 ```bash
 # Run this before docker build
 npm install web-vitals
+```
 
 #### Docker Management Commands
-```
+```bash
 # View running containers
 docker ps
 
