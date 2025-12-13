@@ -24,7 +24,7 @@ The front-end communicates with the REST Countries API and the Unbalance Respons
 
 ### Step 1: Set up the back-end
 
-Install the necessary dependencies and run the back-end application. Refer to the link https://github.com/CisneirosRaphael/compressor-test-back-end.
+Install the necessary dependencies and run the back-end application. Refer to the link https://github.com/CisneirosRaphael/urt-backend.
 Make sure it's correctly configured and running on your local machine or server.
 
 ### Step 2: Install Node.js and npm
