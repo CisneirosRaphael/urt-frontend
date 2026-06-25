@@ -1,6 +1,9 @@
 # Front-end - Unbalance Response Test
 
-The Unbalance Response Test front-end is a React application built with Material-UI (MUI) components designed to interact with its corresponding Python back-end API. Its main purpose is to provide users with an intuitive interface to interact with the Unbalance Response Test API. This includes the ability to store test data in an SQL database, as well as delete and retrieve key information about the tested machines.
+The Unbalance Response Test front-end is a React application built with Material-UI (MUI) components designed to interact with its corresponding Python back-end API. Its main purpose is to provide users with an intuitive interface to interact with the Unbalance Response Test API. This includes the ability to store test data in a SQLite database,
+retrieve, update and delete records, upload vibration test data from
+CSV files, calculate API minimum unbalance, and generate interactive
+Bode-style charts overlaid with manufacturer reference figures.
 For detailed information on the parameters that can be saved for each test, please refer to the API documentation available in the Swagger application.
 The interaction between the front-end and the API is implemented through JavaScript using modern React hooks and Material-UI components for a professional user interface. 
 
@@ -113,9 +116,26 @@ docker exec -it urt-frontend sh
 ```
 
 #### Available Features
-- Save Test Data - Store compressor test information including equipment details, bearing parameters, and vibration probe data
-- Search Test Data - Query and retrieve stored test information with filtering capabilities
-- Data Management - Update existing records and delete obsolete data
-- Responsive Design - Works on desktop and mobile devices
-- Country Flags - Visual representation of test locations with country flags
+- **Save Test General Data** — Store compressor test information including equipment details,
+  design parameters (bearing clearance, pad clearance, oil conditions, critical speeds),
+  test parameters (current clearances, oil inlet conditions, vibration probe tags) and
+  approval status. All numeric inputs support unit selection with automatic conversion
+  to standard units before storage.
+- **Calculate API Unbalance** — Calculate the API 617 unbalance from coupling half
+  weight and maximum continuous speed. Results are saved directly to the database.
+- **Search Test General Data** — Query and retrieve stored test information with filtering
+  by Tag and/or Project. Configurable column visibility with unit display in headers.
+  Approval status shown with colour-coded icons.
+- **Save Test Vibration Data** — Upload CSV files containing 1X vibration
+  amplitude and phase data. Supports amplitude and phase unit selection, rotation
+  direction (counterclockwise / clockwise), and overwrites previous data with
+  confirmation prompt.
+- **Analyse URT** — Generate interactive Plotly charts (Drive End and Non-Drive End)
+  with optional background reference figures aligned to configurable axis ranges.
+  Supports correction factor application (Model Unbalance / Test Unbalance),
+  major axis plotting, three clearance cases (current, minimum, maximum) and
+  test approval / rejection workflow with automatic critical speed validation.
+- **Data Management** — Update existing records and delete obsolete data.
+- **Responsive Design** — Horizontal scroll on wide tables; adaptive layout for
+  different screen sizes.
 
