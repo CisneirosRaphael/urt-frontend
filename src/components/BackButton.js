@@ -1,14 +1,14 @@
-import React from 'react';
-import { Fab, Typography, Box } from '@mui/material';
-import ArrowBackIcon from '@mui/icons-material/ArrowBack';
-import { useNavigate } from 'react-router-dom';
+import React from 'react'
+import { Fab, Typography, Box } from '@mui/material'
+import ArrowBackIcon from '@mui/icons-material/ArrowBack'
+import { useNavigate } from 'react-router-dom'
 
 const BackButton = () => {
-  const navigate = useNavigate();
+  const navigate = useNavigate()
 
   const handleBack = () => {
-    navigate('/');
-  };
+    navigate('/')
+  }
 
   return (
     <Fab
@@ -27,7 +27,7 @@ const BackButton = () => {
       <Typography sx={{ mr: 1 }}>Back</Typography>
       <ArrowBackIcon />
     </Fab>
-  );
-};
+  )
+}
 
-export default BackButton;
+export default BackButton
